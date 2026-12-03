@@ -19,5 +19,5 @@ def wishes(letters: list[str]) -> list[str]:
     for letter in letters:
         if has_wish(letter):
             wish = tidy(letter)
-    tidied.append(wish)
+            tidied.append(wish)
     return tidied
